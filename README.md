@@ -50,3 +50,7 @@ Before treating this repository as evidence of the paid product's functionality,
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 The product's advertised license and the license of this marketing-page repository are separate matters. Add a root project license if the landing-page code is intended for redistribution; preserve third-party media and font rights for all embedded assets.
+
+---
+
+**Ownership certificate:** [ZOP-2026-015](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-015) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
